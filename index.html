@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terra Viva</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <h1 class="site-title">TerraViva</h1>
+    </div>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">INÍCIO</a></li>
+            <li><a href="sobre.html">SOBRE NÓS</a></li>
+            <li><a href="produtos.html">PRODUTOS</a></li>
+            <li><a href="contato.html">CONTATO</a></li>
+            <li><a href="carrinho.html">CARRINHO</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+  <main>
+    <section id="inicio" class="inicio">
+      <div class="container">
+        <h2>BEM-VINDO À TERRAVIVA</h2>
+        <p>Assine seu plano e receba todo mês alimentos ôrganicos</p>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <h2>SOBRE NÓS</h2>
+        <p>A TerraViva nasceu com o propósito de fornecer alimentos orgânicos frescos e sustentáveis, produzidos
+          localmente de forma autossuficiente, fortalecendo a comunidade e promovendo práticas ambientais responsáveis.
+          A empresa busca reduzir desperdício, preservar recursos naturais e inspirar hábitos saudáveis, tornando o
+          bairro um exemplo de inovação e sustentabilidade.</p>
+      </div>
+    </section>
+
+    <section id="produtos" class="catalogo">
+      <div class="container">
+        <h2>PRODUTOS</h2>
+
+        <h3>Frutas</h3>
+
+        <div class="produtos">
+          <div class="produto"><img src="./img/Banana.webp" alt="">
+            <h4>Banana</h4>
+          </div>
+          <div class="produto"><img src="./img/Maça.webp" alt="">
+            <h4>Maçã</h4>
+          </div>
+          <div class="produto"><img src="./img/Laranja.webp" alt="">
+            <h4>Laranja</h4>
+          </div>
+          <div class="produto"><img src="./img/Abacaxi.png" alt="">
+            <h4>Abacaxi</h4>
+          </div>
+          <div class="produto"><img src="./img/Manga.webp" alt="">
+            <h4>Manga</h4>
+          </div>
+
+        </div>
+
+        <h3>Legumes</h3>
+        <div class="produtos">
+          <div class="produto"><img src="./img/Batata.png" alt="">
+            <h4>Batata</h4>
+          </div>
+          <div class="produto"><img src="./img/Cebola.webp" alt="">
+            <h4>Cebola</h4>
+          </div>
+          <div class="produto"><img src="./img/Cenoura.png" alt="">
+            <h4>Cenoura</h4>
+          </div>
+          <div class="produto"><img src="./img/Chuchu.png" alt="">
+            <h4>Chuchu</h4>
+          </div>
+          <div class="produto"><img src="./img/Abrobrinha.jpg" alt="">
+            <h4>Abobrinha</h4>
+          </div>
+        </div>
+
+
+        <h3>Vegetais</h3>
+        <div class="produtos">
+          <div class="produto"><img src="./img/Alface.png" alt="">
+            <h4>Alface</h4>
+          </div>
+          <div class="produto"><img src="./img/Couve.jpg" alt="">
+            <h4>Couve</h4>
+          </div>
+          <div class="produto"><img src="./img/Repolho.jpg" alt="">
+            <h4>Repolho</h4>
+          </div>
+          <div class="produto"><img src="./img/Cebolinha.auto" alt="">
+            <h4>Cebolinha</h4>
+          </div>
+          <div class="produto"><img src="./img/Escarola.jpg" alt="">
+            <h4>Escarola</h4>
+          </div>
+
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2>Fale Conosco</h2>
+        <p>Email: contato@terraviva.com</p>
+        <p>Telefone: (DDD) 00000-0000</p>
+        <p>Endereço: Rua XXXXX XXXXX, 000 - São Paulo, SP</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Terra Viva. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+
+<script>
+document.getElementById("menu-toggle").addEventListener("click", function() {
+    document.getElementById("menu").classList.toggle("show");
+});
+</script>
+
+</body>
+
+</html>

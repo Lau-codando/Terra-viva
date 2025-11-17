@@ -1,0 +1,310 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header (padronizado) */
+header {
+  background-image: url("img/textura header.png");
+  color:white;
+  padding: 25px 0;
+}
+
+
+header h1 {
+  text-align:center;
+  font-size:clamp(1.25rem, 2.4vw, 2.2rem);
+  font: weight 10px;
+  font-family:"Inter", Arial, sans-serif;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.site-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.15);
+  border: 2px solid white;
+  color: white;
+  font-size: 1.2rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+nav {
+  background-image: url("img/textura header.png");
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  list-style: none;
+  padding: 12px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover { color:#d0ffd0; text-decoration:underline; }
+
+
+.contato {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.intro h2 {
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  margin-bottom: 30px;
+  color: #555555;
+}
+
+.secao-mvv {
+  background-color: #91b998;
+  color: #f2f2f2;
+  padding: 60px 0;
+  text-align: center;
+  background-image: url(img/imagem\ inicio.png); /* caminho da imagem */
+  background-size: cover; /* cobre todo o espaço */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat; /* impede repetição */
+  min-height: 90vh; /* garante que ocupe toda a tela */
+}
+
+.titulo-principal {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: #f0f0f0;
+  border-bottom: 2px solid #f0f0f0;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+.historias {
+  /* Removido 'display: flex', 'justify-content: center', 'flex-wrap: wrap', e 'gap: 5px;' 
+     pois .historias é um único bloco de conteúdo, não um contêiner de múltiplos itens. */
+     
+  /* Centralização e Limitação de Largura (Mantido do código original) */
+  max-width: 1200px;
+  /* Removida a largura fixa de 1200px */
+  margin: 0 auto; /* Centraliza o bloco na horizontal */
+  
+  /* Margem Superior e Inferior, para separar do fundo e dos cards (Ajustado) */
+  margin-top: 30px; 
+  margin-bottom: 30px;
+  width: 65em;
+  
+  
+  /* Estilos Visuais (Mantidos do código original) */
+  background-color: #f9f9f9;
+  color: #222;
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+
+}
+
+
+
+
+
+
+
+
+
+/*
+.historias{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 1200px;
+  margin: auto;
+  background-color: #f9f9f9;
+  color: #222;
+  width: 1200px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+  margin: 0 auto;
+  margin: 30px;
+}
+  */
+
+.historias:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.historias h3 {
+  font-size: 1.5em;
+  color: #006d3b;
+  margin-bottom: 15px;
+}
+
+.historias p {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.cards-mvv {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card-mvv {
+  background-color: #f9f9f9;
+  color: #222;
+  width: 320px;
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+}
+
+.card-mvv:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.card-mvv h3 {
+  font-size: 1.5em;
+  color: #006d3b;
+  margin-bottom: 15px;
+}
+
+.card-mvv p {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+footer {
+  background-image: url(img/textura\ header.png);
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.95rem;
+}
+@media (max-width: 480px) {
+    .historias {
+        background: #fff;
+        padding: 30px;
+        border-radius: 30px;
+        margin: 45px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: auto;   /* IMPORTANTE para não forçar 65em no mobile */
+    }
+
+    .historias p {
+        margin: 0;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+main{width: auto;
+  height: 149vh;
+}
+
+  form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .rating label {
+    font-size: 1.8rem;
+  }
+  .historias{
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+
+  form {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .rating label {
+    font-size: 1.6rem;
+  }
+
+  form input, form textarea {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none; /* Escondido no mobile */
+  }
+
+  nav.show {
+    display: block; /* Mostra quando clicar */
+  }
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    gap: 18px;
+  }
+}

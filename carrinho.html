@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras</title>
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <h1 class="site-title">TerraViva</h1>
+    </div>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">INÍCIO</a></li>
+            <li><a href="sobre.html">SOBRE NÓS</a></li>
+            <li><a href="produtos.html">PRODUTOS</a></li>
+            <li><a href="contato.html">CONTATO</a></li>
+            <li><a href="carrinho.html">CARRINHO</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="carrinho">
+      <h1>Carrinho de compras</h1>
+      <h2>Itens:</h2>
+      <ul id="carrinho-container">
+      </ul>
+      <h3>Total: R$ <span id="total">29,90</span></h3>
+      <input type="button" id="comprar-agora" value="comprar agora">
+
+  <script>
+    // Exibe os produtos salvos
+    function carregarCarrinho() {
+      const container = document.getElementById('carrinho-container');
+      const totalElement = document.getElementById('total');
+
+      let carrinho = JSON.parse(localStorage.getItem('carrinho')) || [];
+
+      container.innerHTML = '';
+
+      if (carrinho.length === 0) {
+        container.innerHTML = '<p>Seu carrinho está vazio 🛍️</p>';
+        totalElement.textContent = '';
+        return;
+      }
+
+      let total = 0;
+
+      carrinho.forEach((item, index) => {
+        total += item.preco;
+        container.innerHTML += `
+          <div class="item-carrinho">
+            <p>${item.nome} - R$ ${item.preco.toFixed(2)}</p>
+            <button onclick="removerItem(${index})">Remover</button>
+          </div>
+        `;
+      });
+
+      totalElement.textContent = `Total: R$ ${total.toFixed(2)}`;
+    }
+
+    // Remove um item específico
+    function removerItem(index) {
+      let carrinho = JSON.parse(localStorage.getItem('carrinho')) || [];
+      carrinho.splice(index, 1);
+      localStorage.setItem('carrinho', JSON.stringify(carrinho));
+      carregarCarrinho();
+    }
+
+    // Limpa tudo
+    function limparCarrinho() {
+      localStorage.removeItem('carrinho');
+      carregarCarrinho();
+    }
+
+    // Carrega os itens ao abrir a página
+    window.addEventListener('load', carregarCarrinho);
+  </script>
+         
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Terra Viva. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("menu-toggle").addEventListener("click", function() {
+    document.getElementById("menu").classList.toggle("show");
+});
+</script>
+
+</body>
+</html>

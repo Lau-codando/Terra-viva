@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terra Viva — Contato</title>
+  <link rel="stylesheet" href="contato.css" />
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <h1 class="site-title">TerraViva</h1>
+    </div>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">INÍCIO</a></li>
+            <li><a href="sobre.html">SOBRE NÓS</a></li>
+            <li><a href="produtos.html">PRODUTOS</a></li>
+            <li><a href="contato.html">CONTATO</a></li>
+            <li><a href="carrinho.html">CARRINHO</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <main class="container" role="main">
+    <section class="contato">
+      <div class="intro">
+       
+        
+      </div>
+
+      <form action="#" method="post" novalidate>
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text" placeholder="Ex: Gabriel Macedo" required />
+
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="seu@email.com" required />
+
+        <label for="telefone">Telefone</label>
+        <input id="telefone" name="telefone" type="tel" placeholder="(00) 00000-0000" />
+
+        <label for="endereco">Endereço</label>
+        <input id="endereco" name="endereco" type="text" placeholder="Rua Exemplo, 123" />
+
+        <label for="cidade">Cidade</label>
+        <input id="cidade" name="cidade" type="text" placeholder="Ex: São Paulo" />
+
+        <div class="rating-text" id="ratingText" aria-live="polite">Avalie sua experiência</div>
+        <div class="rating" id="stars" role="radiogroup" aria-label="Avaliação de 1 a 5 estrelas">
+          <button type="button" class="star" data-value="1" aria-checked="false" role="radio">★</button>
+          <button type="button" class="star" data-value="2" aria-checked="false" role="radio">★</button>
+          <button type="button" class="star" data-value="3" aria-checked="false" role="radio">★</button>
+          <button type="button" class="star" data-value="4" aria-checked="false" role="radio">★</button>
+          <button type="button" class="star" data-value="5" aria-checked="false" role="radio">★</button>
+        </div>
+
+        <label class="titulo-comentario" for="comentario">Deixe seu comentário aqui...</label>
+        <textarea id="comentario" name="comentario" placeholder="Deixe seu comentário aqui..."></textarea>
+
+        <div class="buttons">
+          <button type="submit" class="enviar">Enviar</button>
+          <button type="reset" class="limpar">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Terra Viva. Todos os direitos reservados.</p>
+  </footer>
+
+<script>
+document.getElementById("menu-toggle").addEventListener("click", function() {
+    document.getElementById("menu").classList.toggle("show");
+});
+</script>
+
+</body>
+</html>
